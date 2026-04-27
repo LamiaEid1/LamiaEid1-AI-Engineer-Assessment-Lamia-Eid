@@ -1,0 +1,20 @@
+{
+  "name": "apex-ai-intake-triage",
+  "version": "1.0.0",
+  "description": "AI-powered intake and triage pipeline for a tutoring platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/demo.js",
+    "test": "node src/demo.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

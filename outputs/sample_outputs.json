@@ -1,0 +1,111 @@
+[
+  {
+    "ticket_id": "TKT-E4CFB3C9",
+    "source": "chat",
+    "ingested_at": "2026-04-26T11:49:37.814Z",
+    "raw_message": "Hi, I'm trying to book a math tutor for IGCSE but I can't see any available time slots after selecting the teacher.",
+    "category": "Bug Report",
+    "priority": "High",
+    "confidence": 90,
+    "core_issue": "User cannot see available time slots",
+    "identifiers": [
+      {
+        "type": "subject",
+        "value": "math"
+      },
+      {
+        "type": "exam_type",
+        "value": "IGCSE"
+      },
+      {
+        "type": "user_action",
+        "value": "book a tutor"
+      }
+    ],
+    "urgency_signal": "HIGH",
+    "routing_destination": "Engineering",
+    "fallback_routing": false,
+    "escalate": false,
+    "escalation_reasons": [],
+    "summary": "The user is reporting a bug when attempting to book a math tutor for IGCSE, specifically stating that no available time slots are visible after selecting a teacher. This issue has been classified as a high-priority bug report with a 90% confidence level. The user is experiencing a significant obstruction to their booking process, indicating a need for urgent assistance to resolve the issue."
+  },
+  {
+    "ticket_id": "TKT-C511A983",
+    "source": "web_form",
+    "ingested_at": "2026-04-26T11:49:39.238Z",
+    "raw_message": "It would be really helpful if we could compare tutors based on ratings, price, and availability in one view before booking.",
+    "category": "Feature Request",
+    "priority": "Medium",
+    "confidence": 95,
+    "core_issue": "User requests comparison feature",
+    "identifiers": [],
+    "urgency_signal": "LOW",
+    "routing_destination": "Product",
+    "fallback_routing": false,
+    "escalate": false,
+    "escalation_reasons": [],
+    "summary": "The user has submitted a feature request to compare tutors based on ratings, price, and availability in a single view prior to booking. This request is categorized as a medium priority and has a confidence level of 95%. The user is seeking to enhance their booking experience with a more comprehensive comparison tool."
+  },
+  {
+    "ticket_id": "TKT-18A68802",
+    "source": "chat",
+    "ingested_at": "2026-04-26T11:49:40.155Z",
+    "raw_message": "I booked a session yesterday but I didn't receive any confirmation email or session details. Can you check if my booking went through?",
+    "category": "Technical Question",
+    "priority": "High",
+    "confidence": 90,
+    "core_issue": "User missing session details",
+    "identifiers": [
+      {
+        "type": "time_reference",
+        "value": "yesterday"
+      },
+      {
+        "type": "user_action",
+        "value": "booked a session"
+      }
+    ],
+    "urgency_signal": "HIGH",
+    "routing_destination": "Product",
+    "fallback_routing": false,
+    "escalate": false,
+    "escalation_reasons": [],
+    "summary": "The user has submitted a high-priority technical question regarding a booking they made yesterday, for which they did not receive a confirmation email or session details. The core issue is that the user's booking status is unclear, and they are seeking confirmation on whether their booking was successful. The user is experiencing a sense of urgency as they need to know the status of their booking."
+  },
+  {
+    "ticket_id": "TKT-1C0671D6",
+    "source": "chat",
+    "ingested_at": "2026-04-26T11:49:41.075Z",
+    "raw_message": "Is there a way to get help choosing the right major or university based on my interests?",
+    "category": "Technical Question",
+    "priority": "Low",
+    "confidence": 90,
+    "core_issue": "Student requests guidance",
+    "identifiers": [],
+    "urgency_signal": "LOW",
+    "routing_destination": "Product",
+    "fallback_routing": false,
+    "escalate": false,
+    "escalation_reasons": [],
+    "summary": "The user has submitted a technical question regarding guidance on selecting a major or university that aligns with their interests. The core issue revolves around seeking assistance with making an informed decision about their academic path. This is classified as a low-priority inquiry with no indicated urgency."
+  },
+  {
+    "ticket_id": "TKT-A5C36C1A",
+    "source": "web_form",
+    "ingested_at": "2026-04-26T11:49:41.891Z",
+    "raw_message": "The platform is not loading properly and none of the tutors are showing up. Multiple users are facing the same issue.",
+    "category": "Incident/Outage",
+    "priority": "High",
+    "confidence": 98,
+    "core_issue": "Platform is not loading properly",
+    "identifiers": [],
+    "urgency_signal": "CRITICAL",
+    "routing_destination": "Engineering + IT/Security",
+    "fallback_routing": false,
+    "escalate": true,
+    "escalation_reasons": [
+      "Outage keyword detected: \"multiple users\" — potential system-wide incident"
+    ],
+    "summary": "The user is reporting a high-priority incident/outage issue where the platform is not loading properly. Multiple users are affected, and none of the tutors are visible, indicating a potentially widespread problem. The issue is classified with high confidence and urgency, requiring immediate attention to resolve the outage and restore platform functionality."
+  }
+]
